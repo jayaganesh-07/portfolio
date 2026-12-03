@@ -304,7 +304,7 @@ export default function Hero({ onCopy, onToast }) {
                 <div className="grid grid-cols-3 gap-2.5 text-center">
                   <div className="rounded-xl border px-2 py-2.5" style={{ backgroundColor: "var(--bg-secondary)", borderColor: "var(--border-subtle)" }}>
                     <p className="font-display text-sm font-bold" style={{ color: "var(--accent-sage)" }}>
-                      2+
+                      3+
                     </p>
                     <p className="font-mono text-[10px]" style={{ color: "var(--text-muted)" }}>
                       Live Apps

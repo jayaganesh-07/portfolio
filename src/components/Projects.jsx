@@ -3,7 +3,7 @@ import { PROFILE, PROJECTS } from "../data/portfolioData";
 import InteractiveButton from "./InteractiveButton";
 
 const PROJECT_FILTERS = [
-  { id: "all", label: "All (2)" },
+  { id: "all", label: `All (${PROJECTS.length})` },
   { id: "react", label: "React.js" },
   { id: "javascript", label: "JavaScript & Data" },
 ];
@@ -47,7 +47,7 @@ export default function Projects({ onSelectProject }) {
           </div>
         </div>
 
-        <div className="mt-10 grid gap-8 lg:grid-cols-2">
+        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {visibleProjects.map((project, idx) => {
             const isSand = project.accent === "sand";
             return (

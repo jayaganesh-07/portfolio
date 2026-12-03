@@ -135,6 +135,30 @@ export const PROJECTS = [
     ],
     hasCalculator: true,
   },
+  {
+    id: "qcare",
+    category: "react",
+    indexLabel: "03 · HealthTech / Smart Queue",
+    badge: "Hospital Queue System",
+    metaRight: "Hosted on Vercel",
+    title: "Qcare",
+    subtitle: "Smart Hospital Queue Management System",
+    image: "/assets/project-qcare.jpg",
+    imageAlt: "Smart hospital digital queue management dashboard on midnight-navy display",
+    accent: "sage",
+    liveUrl: "https://react-3264.vercel.app/",
+    tags: ["React.js", "Vite", "Tailwind CSS", "Vercel"],
+    summary:
+      "Built a full-featured hospital digital queue and outpatient token management web application enabling patients to browse 12 specialties and doctors, book tokens via OTP login, track live wait times, access 24/7 emergency triage, and submit visit feedback.",
+    highlights: [
+      "Implemented multi-view client-side routing across Home, Departments, Doctors, Services, Emergency, and Feedback.",
+      "Built live department queue tracking across 12 medical specialties with specialist counts and estimated wait times.",
+      "Created password-free Patient & Admin OTP login flows, token alert notifications, and a live Track Token view.",
+      "Added interactive department modals, doctor directory filters, FAQ accordion, and animated KPI counters.",
+      "Deployed on Vercel for fast, responsive access across desktop and mobile devices.",
+    ],
+    hasCalculator: false,
+  },
 ];
 
 export const CODE_REFERENCES = {
